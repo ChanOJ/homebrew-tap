@@ -2,9 +2,10 @@
 
 ## ClamStop
 
-[ClamStop](https://github.com/ChanOJ/ClamStop) is a menu bar app that puts your Mac to sleep when
-you close its lid, even in clamshell mode (macOS 14 Sonoma or later). This cask installs the full
-edition; ClamStop Lite is not distributed here.
+[ClamStop](https://github.com/ChanOJ/ClamStop) is a free, open source Mac menu bar app: your
+MacBook stays awake while work runs, can sleep when you close the lid, and hibernate to spare the
+battery (macOS 14 Sonoma or later). This cask installs the full edition; ClamStop Lite is not
+distributed here.
 
 ```bash
 brew install --cask chanoj/tap/clamstop
