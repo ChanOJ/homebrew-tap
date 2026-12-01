@@ -4,7 +4,7 @@ cask "clamstop" do
 
   url "https://github.com/ChanOJ/ClamStop/releases/download/v#{version}/ClamStop-#{version}.dmg"
   name "ClamStop"
-  desc "Menu bar app that forces sleep on lid close, even in clamshell mode"
+  desc "Keep a MacBook awake while work runs, and put it to sleep afterwards"
   homepage "https://chanoj.github.io/ClamStop/"
 
   livecheck do
