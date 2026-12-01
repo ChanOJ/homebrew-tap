@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  cask:
+    name: Style and audit
+    runs-on: macos-26
+    permissions:
+      contents: read
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # Homebrew only audits casks of a tap: copy this checkout there and trust it.
+      - name: Add the tap
+        run: |
+          tap="$(brew --repository)/Library/Taps/chanoj/homebrew-tap"
+          mkdir -p "$tap"
+          ditto "$GITHUB_WORKSPACE" "$tap"
+          brew trust --tap chanoj/tap
+      - run: brew style chanoj/tap
+      - run: brew audit --cask --strict --online chanoj/tap/clamstop
+        env:
+          HOMEBREW_GITHUB_API_TOKEN: ${{ github.token }}
