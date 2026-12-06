@@ -1,6 +1,6 @@
 cask "clamstop" do
-  version "1.0.0"
-  sha256 "5789e7f5827d59e21ac6b2d4bd75c16697c56e8a8726d9f0eab4ef1d8dbf4ce1"
+  version "1.1.0"
+  sha256 "fdc8de0c126e4f4add36bda898ea2c6a41c25fb3b78d0db3f847d3931c6b07eb"
 
   url "https://github.com/ChanOJ/ClamStop/releases/download/v#{version}/ClamStop-#{version}.dmg"
   name "ClamStop"
