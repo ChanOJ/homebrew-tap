@@ -17,5 +17,5 @@ dist/
 tmp/
 *.dmg
 
-# Personal Claude Code settings
+# Personal harness settings
 .claude/settings.local.json
