@@ -16,18 +16,13 @@ global instructions first.
 ## Rules
 
 - Pull requests only. This repository has no GitHub auto-merge: merge once "Style and audit" is
-  green (on "Pousse et merge", merge it after CI, do not wait on a watcher). macOS runners often
-  stay queued: `~/Code/Tooling/ci-unstick.sh --ensure ChanOJ/ClamStop ChanOJ/homebrew-tap` at start
-  and after each push (global rule).
+  green (on "Pousse et merge", merge it after CI, do not wait on a watcher).
 - Never add a destructive step to the cask's `uninstall` stanza: it also runs on `brew upgrade`.
   What the app and `--suspend-agent-hooks` do around a removal: ClamStop `docs/updates.md`
   ("Homebrew").
 - After each final ClamStop release: from an up-to-date `main`, new branch, `scripts/bump.sh`,
   commit `Casks/clamstop.rb`, pull request. Until then `brew install` gets the previous version,
   which updates itself with Sparkle.
-- The official `homebrew/cask` is not targeted for now: the repository is under 30 days old until
-  2026-12-26 and below the notability thresholds (225 stars, or 90 forks/watchers when
-  self-submitted; 75/30/30 when submitted by someone else).
 - Before installing a ClamStop build on the author's Mac, read ClamStop `AGENTS.md`
   ("Installing a new build"): Homebrew shares the app in `/Applications`.
 

@@ -7,3 +7,7 @@
   administrator password, suspends the agent hooks and reinstalls; the app puts the hooks back and
   registers the service again by itself.
 - This Mac's cask metadata was still at 1.0.0 while the app had been replaced by hand.
+
+- 2026-12-26 or later: the official `homebrew/cask` is not targeted for now: the repository is under 30 days old until
+  2026-12-26 and below the notability thresholds (225 stars, or 90 forks/watchers when
+  self-submitted; 75/30/30 when submitted by someone else).
