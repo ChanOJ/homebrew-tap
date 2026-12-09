@@ -12,6 +12,8 @@ cask "clamstop" do
     strategy :github_latest
   end
 
+  deprecate! date: "2026-12-09", because: "is now Sleep Steward", replacement_cask: "sleep-steward"
+
   auto_updates true
   depends_on macos: :sonoma
 
