@@ -2,10 +2,10 @@ cask "clamstop" do
   version "1.1.0"
   sha256 "fdc8de0c126e4f4add36bda898ea2c6a41c25fb3b78d0db3f847d3931c6b07eb"
 
-  url "https://github.com/ChanOJ/ClamStop/releases/download/v#{version}/ClamStop-#{version}.dmg"
+  url "https://github.com/ChanOJ/SleepSteward/releases/download/v#{version}/ClamStop-#{version}.dmg"
   name "ClamStop"
   desc "Keep a MacBook awake while work runs, and put it to sleep afterwards"
-  homepage "https://chanoj.github.io/ClamStop/"
+  homepage "https://chanoj.github.io/SleepSteward/"
 
   livecheck do
     url :url

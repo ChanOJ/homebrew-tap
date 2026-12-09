@@ -1,7 +1,7 @@
 # homebrew-tap: project notes
 
 Public personal Homebrew tap `ChanOJ/homebrew-tap` (created 2026-12-01), local copy
-`~/Code/homebrew-tap`. One cask, `clamstop` (full edition of ClamStop, `ChanOJ/ClamStop`; the Lite
+`~/Code/homebrew-tap`. One cask, `clamstop` (full edition of ClamStop, `ChanOJ/SleepSteward`; the Lite
 edition is not distributed here). Install command and uninstall steps: `README.md`. Also read the
 global instructions first.
 

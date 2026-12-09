@@ -2,7 +2,7 @@
 
 ## ClamStop
 
-[ClamStop](https://github.com/ChanOJ/ClamStop) is a free, open source Mac menu bar app: your
+[ClamStop](https://github.com/ChanOJ/SleepSteward) is a free, open source Mac menu bar app: your
 MacBook stays awake while work runs, can sleep when you close the lid, and hibernate to spare the
 battery (macOS 14 Sonoma or later). This cask installs the full edition; ClamStop Lite is not
 distributed here.
@@ -28,7 +28,7 @@ Running step 2 alone stops the background service, which restores the sleep sett
 (administrator password asked), and, with ClamStop later than 1.0.0, removes the AI agent hooks
 (they come back if you install ClamStop again without `--zap`). With 1.0.0, or if the app was
 deleted first, the hooks stay: see
-[If the app was deleted first](https://github.com/ChanOJ/ClamStop#if-the-app-was-deleted-first).
+[If the app was deleted first](https://github.com/ChanOJ/SleepSteward/blob/main/docs/user-guide.md#if-the-app-was-deleted-first).
 
 ## After each ClamStop release
 
