@@ -6,6 +6,12 @@
 your MacBook stays awake while work runs, can sleep when you close the lid, and hibernate to spare
 the battery (macOS 14 Sonoma or later).
 
+Homebrew loads a cask from another tap than its own only once you trust it:
+
+```bash
+brew trust --cask chanoj/tap/sleep-steward
+```
+
 ```bash
 brew install --cask chanoj/tap/sleep-steward
 ```
