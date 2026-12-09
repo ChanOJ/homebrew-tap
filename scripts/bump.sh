@@ -3,7 +3,7 @@
 # Usage: scripts/bump.sh [version]
 set -euo pipefail
 
-repo=ChanOJ/ClamStop
+repo=ChanOJ/SleepSteward
 root=$(cd "$(dirname "$0")/.." && pwd)
 cask="${root}/Casks/clamstop.rb"
 
