@@ -1,7 +1,7 @@
 # To do
 
-- Test `brew uninstall` (module "Hooks around a Homebrew removal" of ClamStop
-  `docs/test-plans/manual-full.md`); then update ClamStop `docs/updates.md`.
+- Test `brew uninstall` (module "Hooks around a Homebrew removal" of SleepSteward
+  `docs/test-plans/manual-full.md`), with `sleep-steward`; then update its `docs/updates.md`.
 - Tested with 1.1.0 on 2026-12-06 (macOS 27.2.1): `brew upgrade` skips (the cask has
   `auto_updates` and the app is already at that version: expected); `brew reinstall` asks the
   administrator password, suspends the agent hooks and reinstalls; the app puts the hooks back and

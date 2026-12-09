@@ -1,11 +1,11 @@
 #!/bin/bash
-# Points Casks/clamstop.rb to a ClamStop release (the latest final one by default).
+# Points Casks/sleep-steward.rb to a Sleep Steward release (the latest final one by default).
 # Usage: scripts/bump.sh [version]
 set -euo pipefail
 
 repo=ChanOJ/SleepSteward
 root=$(cd "$(dirname "$0")/.." && pwd)
-cask="${root}/Casks/clamstop.rb"
+cask="${root}/Casks/sleep-steward.rb"
 
 version=${1:-}
 if [[ -z "${version}" ]]
@@ -21,7 +21,7 @@ fi
 
 dir=$(mktemp -d)
 trap 'rm -rf "${dir}"' EXIT
-dmg="ClamStop-${version}.dmg"
+dmg="SleepSteward-${version}.dmg"
 gh release download "v${version}" --repo "${repo}" --dir "${dir}" --pattern "${dmg}" --pattern "${dmg}.sha256"
 # The downloaded file must match the checksum published with the release.
 (cd "${dir}" && shasum -a 256 -c "${dmg}.sha256")
@@ -32,4 +32,4 @@ sed -i.bak \
   -e "s/^  sha256 \".*\"/  sha256 \"${sha}\"/" \
   "${cask}"
 rm "${cask}.bak"
-echo "clamstop ${version} ${sha}"
+echo "sleep-steward ${version} ${sha}"

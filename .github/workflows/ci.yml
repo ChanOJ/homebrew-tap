@@ -28,6 +28,6 @@ jobs:
           ditto "$GITHUB_WORKSPACE" "$tap"
           brew trust --tap chanoj/tap
       - run: brew style chanoj/tap
-      - run: brew audit --cask --strict --online chanoj/tap/clamstop
+      - run: brew audit --cask --strict --online chanoj/tap/sleep-steward
         env:
           HOMEBREW_GITHUB_API_TOKEN: ${{ github.token }}
