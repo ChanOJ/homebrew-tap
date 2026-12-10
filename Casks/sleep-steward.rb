@@ -5,7 +5,7 @@ cask "sleep-steward" do
   url "https://github.com/ChanOJ/SleepSteward/releases/download/v#{version}/SleepSteward-#{version}.dmg"
   name "Sleep Steward"
   desc "Keep a MacBook awake while work runs, and put it to sleep afterwards"
-  homepage "https://chanoj.github.io/SleepSteward/"
+  homepage "https://sleepsteward.mach73.eu/"
 
   livecheck do
     url :url
