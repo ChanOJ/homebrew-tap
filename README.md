@@ -18,9 +18,9 @@ brew install --cask chanoj/tap/sleep-steward
 
 Updates come from the app itself (menu > Check for Updates…) or from `brew upgrade`.
 
-The former cask `clamstop` (ClamStop 1.x) is deprecated: Sleep Steward is a separate app that does
-not take over ClamStop's settings. Uninstall ClamStop first (below, with `clamstop` in place of
-`sleep-steward`, and its own **Uninstall ClamStop…** button).
+The former cask `clamstop` (ClamStop 1.x) was removed: Sleep Steward is a separate app that does
+not take over ClamStop's settings, and the two must not run on the same Mac. If ClamStop is still
+installed, click **Uninstall ClamStop…** in its Settings > App before installing Sleep Steward.
 
 ### Uninstall
 

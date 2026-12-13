@@ -7,8 +7,8 @@ global instructions first.
 
 ## Map
 
-- `Casks/sleep-steward.rb`: the cask. `Casks/clamstop.rb`: ClamStop 1.x, deprecated on
-  2026-12-09 (Sleep Steward is a separate app), kept for its uninstall. Description and README
+- `Casks/sleep-steward.rb`: the cask. The `clamstop` cask (ClamStop 1.x) was removed on 2026-12-13
+  without a `tap_migrations.json` entry (separate apps, no migration; never run both). Description and README
   follow `docs/brand.md` of the SleepSteward repository (change that first). `brew style` refuses "Mac" in a cask `desc` ("MacBook" passes).
 - `scripts/bump.sh [version]`: points the cask at a Sleep Steward release (latest final by default):
   checks the published SHA-256, then edits version and checksum.
