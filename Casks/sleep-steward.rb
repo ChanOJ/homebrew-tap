@@ -1,6 +1,6 @@
 cask "sleep-steward" do
-  version "2.0.1"
-  sha256 "839f203ff04c78613fc18981f778466e8fe48057959c55eb2043bd562ed89f44"
+  version "2.1.0"
+  sha256 "480919f1c2cb21746d0c76470ff50e48760243da718eebb0b248764bd6403eaa"
 
   url "https://github.com/ChanOJ/SleepSteward/releases/download/v#{version}/SleepSteward-#{version}.dmg"
   name "Sleep Steward"
