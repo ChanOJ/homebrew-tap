@@ -17,8 +17,8 @@ dist/
 tmp/
 *.dmg
 
-# Personal harness settings
-.claude/settings.local.json
+# Harness files: never committed (setup and preview commands are in the README).
+.claude/
 
 # Claude Code reads AGENTS.md by itself: a CLAUDE.md would hide it.
 CLAUDE.md
